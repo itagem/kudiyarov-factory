@@ -1,0 +1,2517 @@
+Kudiyarov Factory - source code
+===============================
+
+----- index.source.html -----
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8" />
+  <script>document.documentElement.classList.add('js');</script>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="theme-color" content="#2b1b10" />
+  <meta name="description" content="Kudiyarov Factory — фабрика мягкой мебели в Алматы. Диваны и кресла, сшитые вручную, с доставкой по городу." />
+  <title>Kudiyarov Factory — мягкая мебель с характером</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link rel="preconnect" href="https://images.unsplash.com" />
+  <link href="https://fonts.googleapis.com/css2?family=DM+Serif+Display:ital@0;1&family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,500;0,9..144,600;1,9..144,400&family=Nunito+Sans:wght@300;400;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Верхняя служебная полоса -->
+  <div class="topbar">
+    <div class="container topbar__inner">
+      <span class="topbar__place">
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+        Алматы, ЖК O'NER
+      </span>
+      <span class="topbar__dot" aria-hidden="true"></span>
+      <span>Ежедневно, 10:00–18:30</span>
+      <a class="topbar__phone" href="tel:+77470939235">+7 747 093 92 35</a>
+    </div>
+  </div>
+
+  <!-- Шапка -->
+  <header class="header" id="header">
+    <div class="container header__inner">
+      <a class="logo" href="#home" aria-label="Kudiyarov Factory — на главную">
+        <span class="logo__mark" aria-hidden="true">
+          <img src="assets/logo-tree.png" alt="" />
+        </span>
+        <span class="logo__text">
+          <strong>Kudiyarov</strong>
+          <small>factory</small>
+        </span>
+      </a>
+
+      <nav class="nav" id="nav" aria-label="Основная навигация">
+        <a href="#about">О фабрике</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#materials">Материалы</a>
+        <a href="#process">Процесс</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+
+      <div class="header__actions">
+        <a class="btn btn--outline btn--small header__calc" href="#contacts">Рассчитать заказ</a>
+        <button class="burger" id="burger" type="button" aria-label="Открыть меню" aria-expanded="false" aria-controls="nav">
+          <span></span><span></span><span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- Главный экран -->
+    <section class="hero" id="home">
+      <div class="hero__glow" aria-hidden="true"></div>
+      <div class="container hero__inner">
+        <div class="hero__content" data-reveal>
+          <span class="eyebrow"><span class="eyebrow__line"></span> Фабрика мягкой мебели · Алматы</span>
+          <h1>Мебель, в которой <em>хочется жить</em></h1>
+          <p class="hero__lead">
+            Диваны и кресла, которые шьют вручную и с душой. Тёплые ткани,
+            честное дерево и формы, созданные для долгих вечеров дома.
+          </p>
+          <div class="hero__buttons">
+            <a class="btn btn--primary" href="#catalog">Смотреть каталог <span aria-hidden="true">→</span></a>
+            <a class="btn btn--ghost js-wa" href="https://wa.me/77470939235" data-message="Здравствуйте! Хочу подобрать мягкую мебель.">Написать в WhatsApp</a>
+          </div>
+          <div class="hero__stats">
+            <div class="stat"><strong>5.0</strong><span>рейтинг в 2ГИС</span></div>
+            <div class="stat"><strong>136</strong><span>отзывов клиентов</span></div>
+            <div class="stat"><strong>Своя</strong><span>фабрика в Алматы</span></div>
+          </div>
+        </div>
+
+        <div class="hero__visual" data-reveal>
+          <div class="hero__frame">
+            <img src="https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=85" alt="Уютный диван в светлой гостиной" fetchpriority="high" />
+          </div>
+          <div class="hero__small">
+            <img src="https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;fit=crop&amp;w=700&amp;q=85" alt="Кресло в деревянном интерьере" />
+          </div>
+          <div class="hero__seal" aria-hidden="true">
+            <span>сделано</span>
+            <strong>в Алматы</strong>
+            <span>· с любовью ·</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="container hero__scroll" aria-hidden="true">
+        <span>Листайте вниз</span>
+        <i></i>
+      </div>
+    </section>
+
+    <!-- О фабрике -->
+    <section class="section about" id="about">
+      <div class="container about__inner">
+        <div class="about__media" data-reveal>
+          <div class="about__photo">
+            <img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1100&amp;q=85" alt="Интерьер с мягкой мебелью и деревянными элементами" />
+          </div>
+        </div>
+
+        <div class="about__text" data-reveal>
+          <span class="section-label">О фабрике</span>
+          <h2>Характер мебели начинается с деталей</h2>
+          <p class="section-lead">
+            Мы не шьём «как у всех». Каждый диван собирается под конкретный дом:
+            вы выбираете форму, ткань и детали, а мы аккуратно доводим их до готовности.
+          </p>
+          <p>
+            Наша фабрика работает в Алматы. Здесь дерево, пена и ткань превращаются
+            в вещи, которые потом много лет будут встречать вас дома.
+          </p>
+
+          <ul class="feature-list">
+            <li>
+              <span class="feature-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M4 18h16M6 18V9l6-4 6 4v9M9 18v-5h6v5"/></svg>
+              </span>
+              <span><strong>Продуманный каркас</strong><small>Основа, которая служит долго</small></span>
+            </li>
+            <li>
+              <span class="feature-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 3 4 7v6c0 4 3.4 7 8 8 4.6-1 8-4 8-8V7l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
+              </span>
+              <span><strong>Ткани на выбор</strong><small>Под стиль вашего интерьера</small></span>
+            </li>
+            <li>
+              <span class="feature-list__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M3 15h18M5 15V9h14v6M8 9V6h8v3M8 15v3M16 15v3"/></svg>
+              </span>
+              <span><strong>Пошив под заказ</strong><small>Размеры и детали — ваши</small></span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Каталог -->
+    <section class="section catalog" id="catalog">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-label">Каталог</span>
+            <h2>Коллекция</h2>
+          </div>
+          <p>Формы, которые легко вписываются в жизнь. Нажмите на карточку — обсудим размеры, ткань и цену в WhatsApp.</p>
+        </div>
+
+        <div class="products">
+          <article class="product" data-reveal>
+            <div class="product__image">
+              <img src="https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Прямой диван в ткани тёплого оттенка" />
+              <span class="product__tag">Хит</span>
+            </div>
+            <div class="product__body">
+              <div class="product__row">
+                <h3>Диван «Алматы»</h3>
+                <span>3-местный</span>
+              </div>
+              <p>Чистые линии, мягкие подушки и уютная глубина посадки.</p>
+              <div class="product__foot">
+                <strong>от 390 000 ₸</strong>
+                <button class="link-btn js-wa" type="button" data-message="Здравствуйте! Интересует диван «Алматы». Расскажите, пожалуйста, про размеры и ткани.">Подробнее <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-reveal>
+            <div class="product__image">
+              <img src="https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Уютное кресло с мягкой обивкой" />
+            </div>
+            <div class="product__body">
+              <div class="product__row">
+                <h3>Кресло «Тумар»</h3>
+                <span>Для чтения</span>
+              </div>
+              <p>Обнимающая форма и удобная спинка для долгих вечеров с книгой.</p>
+              <div class="product__foot">
+                <strong>от 165 000 ₸</strong>
+                <button class="link-btn js-wa" type="button" data-message="Здравствуйте! Интересует кресло «Тумар». Расскажите, пожалуйста, подробнее.">Подробнее <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-reveal>
+            <div class="product__image">
+              <img src="https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Угловой диван в современной гостиной" />
+              <span class="product__tag product__tag--alt">Новинка</span>
+            </div>
+            <div class="product__body">
+              <div class="product__row">
+                <h3>Диван «Арай»</h3>
+                <span>Угловой</span>
+              </div>
+              <p>Много места для семьи и гостей, мягкий угол для вечернего кино.</p>
+              <div class="product__foot">
+                <strong>от 620 000 ₸</strong>
+                <button class="link-btn js-wa" type="button" data-message="Здравствуйте! Интересует угловой диван «Арай». Уточните, пожалуйста, размеры и цену.">Подробнее <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+
+          <article class="product" data-reveal>
+            <div class="product__image">
+              <img src="https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=900&amp;q=85" alt="Диван-кровать в светлом интерьере" />
+            </div>
+            <div class="product__body">
+              <div class="product__row">
+                <h3>«Жай»</h3>
+                <span>Диван-кровать</span>
+              </div>
+              <p>Днём — уютный диван, ночью — полноценное спальное место.</p>
+              <div class="product__foot">
+                <strong>от 480 000 ₸</strong>
+                <button class="link-btn js-wa" type="button" data-message="Здравствуйте! Интересует диван-кровать «Жай». Расскажите, пожалуйста, подробнее.">Подробнее <span aria-hidden="true">↗</span></button>
+              </div>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Материалы -->
+    <section class="section materials" id="materials">
+      <div class="container">
+        <div class="section-head section-head--center" data-reveal>
+          <div>
+            <span class="section-label">Материалы</span>
+            <h2>Ткани, к которым хочется прикасаться</h2>
+          </div>
+          <p>Подберём оттенок под ваш интерьер — от тёплой рогожки до глубокого велюра.</p>
+        </div>
+
+        <div class="swatches">
+          <article class="swatch" data-reveal>
+            <span class="swatch__photo">
+              <img src="assets/materials/rogozhka.png" alt="Фактура ткани рогожка" />
+            </span>
+            <h3>Рогожка</h3>
+            <p>Плотная, выразительная фактура. Держит форму и легко вписывается в интерьер.</p>
+          </article>
+          <article class="swatch" data-reveal>
+            <span class="swatch__photo">
+              <img src="assets/materials/bukle.png" alt="Фактура ткани букле" />
+            </span>
+            <h3>Букле</h3>
+            <p>Мягкая «пушистая» поверхность с мелким ворсом. Очень уютная на ощупь.</p>
+          </article>
+          <article class="swatch" data-reveal>
+            <span class="swatch__photo">
+              <img src="assets/materials/velur.png" alt="Фактура ткани велюр" />
+            </span>
+            <h3>Велюр</h3>
+            <p>Глубокий цвет и бархатистый блеск. Любимец для гостиной и спальни.</p>
+          </article>
+          <article class="swatch" data-reveal>
+            <span class="swatch__photo">
+              <img src="assets/materials/eco-kozha.png" alt="Фактура экокожи" />
+            </span>
+            <h3>Экокожа</h3>
+            <p>Практичный вариант с тёплым оттенком. Простая в уходе и долговечная.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Процесс -->
+    <section class="section process" id="process">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-label">Как мы работаем</span>
+            <h2>От идеи до вашей гостиной</h2>
+          </div>
+          <p>Четыре спокойных шага — и мебель уже дома.</p>
+        </div>
+
+        <ol class="steps">
+          <li class="step" data-reveal>
+            <span class="step__num"></span>
+            <h3>Заявка</h3>
+            <p>Рассказываете, что ищете. Отвечаем и уточняем детали.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num"></span>
+            <h3>Выбор ткани</h3>
+            <p>Подбираем оттенок и фактуру, считаем размеры.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num"></span>
+            <h3>Пошив</h3>
+            <p>Собираем каркас и шьём мебель вручную на фабрике.</p>
+          </li>
+          <li class="step" data-reveal>
+            <span class="step__num"></span>
+            <h3>Доставка</h3>
+            <p>Привозим и ставим там, где вы задумали.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- Рейтинг -->
+    <section class="rating" id="reviews">
+      <div class="container">
+        <div class="rating__inner" data-reveal>
+          <div class="rating__score">5.0</div>
+          <div class="rating__body">
+            <span class="section-label section-label--light">Отзывы</span>
+            <h2>Нам доверяют</h2>
+            <p>Оценка 5.0 на основе 136 отзывов в 2ГИС — для нас лучшая награда.</p>
+          </div>
+          <a class="btn btn--light" href="https://2gis.kz/almaty/firm/70000001081095857/tab/reviews" target="_blank" rel="noopener">Читать отзывы <span aria-hidden="true">↗</span></a>
+        </div>
+
+        <div class="reviews-grid">
+          <article class="review" data-reveal>
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Очень довольны диваном: ткань приятная, швы ровные, цвет полностью совпал с образцом. Привезли аккуратно и в срок.»</p>
+            <div class="review__author">
+              <strong>Айгуль</strong>
+              <span>Алматы · 2ГИС</span>
+            </div>
+          </article>
+
+          <article class="review" data-reveal>
+            <div class="review__stars" aria-label="Оценка 5 из 5">★★★★★</div>
+            <p>«Заказала кресло «Тумар» — получилось именно таким, как задумывали. Отдельное спасибо за помощь с выбором ткани и спокойное общение.»</p>
+            <div class="review__author">
+              <strong>Марина</strong>
+              <span>Алматы · 2ГИС</span>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Контакты -->
+    <section class="section contacts" id="contacts">
+      <div class="container">
+        <div class="section-head" data-reveal>
+          <div>
+            <span class="section-label">Контакты</span>
+            <h2>Давайте создадим что-то тёплое</h2>
+          </div>
+          <p>Оставьте заявку — ответим в WhatsApp и поможем с выбором.</p>
+        </div>
+
+        <div class="contacts__grid">
+          <div class="contact-info" data-reveal>
+            <div class="contact-card">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M12 21s7-6.3 7-11a7 7 0 1 0-14 0c0 4.7 7 11 7 11Z"/><circle cx="12" cy="10" r="2.5"/></svg>
+              </span>
+              <div>
+                <strong>Где нас найти</strong>
+                <p>Алматы, проспект Абая, 165/2<br />ЖК O'NER, блок 12, 1 этаж</p>
+                <a class="mini-link" href="https://2gis.kz/almaty/directions/points/%7C76.883056%2C43.239557%3B70000001081095857" target="_blank" rel="noopener">Построить маршрут ↗</a>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
+              </span>
+              <div>
+                <strong>Время работы</strong>
+                <p>Ежедневно, 10:00–18:30<br />Без выходных</p>
+              </div>
+            </div>
+
+            <div class="contact-card">
+              <span class="contact-card__icon" aria-hidden="true">
+                <svg viewBox="0 0 24 24"><path d="M5 4h4l2 5-2.5 1.5a14 14 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2Z"/></svg>
+              </span>
+              <div>
+                <strong>Связаться</strong>
+                <p><a href="tel:+77470939235">+7 747 093 92 35</a><br /><a href="tel:+77082421858">+7 708 242 18 58</a></p>
+                <a class="mini-link" href="https://www.instagram.com/kudiyarovfactory" target="_blank" rel="noopener">Instagram ↗</a>
+              </div>
+            </div>
+          </div>
+
+          <form class="order-form" id="orderForm" data-reveal>
+            <div class="order-form__head">
+              <h3>Заказать консультацию</h3>
+              <p>Заполните поля — откроется WhatsApp с готовым сообщением.</p>
+            </div>
+            <div class="field">
+              <label for="name">Ваше имя</label>
+              <input id="name" name="name" type="text" placeholder="Например, Айгуль" required />
+            </div>
+            <div class="field">
+              <label for="phone">Телефон</label>
+              <input id="phone" name="phone" type="tel" placeholder="+7 ___ ___ __ __" required />
+            </div>
+            <div class="field">
+              <label for="interest">Что интересует</label>
+              <select id="interest" name="interest">
+                <option>Диван</option>
+                <option>Кресло</option>
+                <option>Диван-кровать</option>
+                <option>Подобрать ткань</option>
+                <option>Другое</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="message">Сообщение</label>
+              <textarea id="message" name="message" rows="3" placeholder="Размеры, оттенок, пожелания…"></textarea>
+            </div>
+            <button class="btn btn--primary btn--full js-form-submit" type="submit">Отправить в WhatsApp <span aria-hidden="true">↗</span></button>
+            <p class="form-note">Нажимая кнопку, вы переходите в WhatsApp. Данные не сохраняются на сайте.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Подвал -->
+  <footer class="footer">
+    <div class="container footer__inner">
+      <div class="footer__brand">
+        <a class="logo logo--footer" href="#home">
+          <span class="logo__mark" aria-hidden="true">
+            <img src="assets/logo-tree.png" alt="" />
+          </span>
+          <span class="logo__text"><strong>Kudiyarov</strong><small>factory</small></span>
+        </a>
+        <p>Мягкая мебель, сшитая с теплом.<br />Алматы, Казахстан.</p>
+      </div>
+      <nav class="footer__nav" aria-label="Навигация в подвале">
+        <a href="#about">О фабрике</a>
+        <a href="#catalog">Каталог</a>
+        <a href="#materials">Материалы</a>
+        <a href="#contacts">Контакты</a>
+      </nav>
+      <div class="footer__contact">
+        <a href="tel:+77470939235">+7 747 093 92 35</a>
+        <a href="https://wa.me/77470939235" target="_blank" rel="noopener">WhatsApp</a>
+        <a href="https://www.instagram.com/kudiyarovfactory" target="_blank" rel="noopener">Instagram</a>
+      </div>
+    </div>
+    <div class="container footer__bottom">
+      <span>© 2026 Kudiyarov Factory</span>
+      <span>Сделано с любовью к дереву и ткани</span>
+    </div>
+  </footer>
+
+  <a class="whatsapp-float js-wa" href="https://wa.me/77470939235" data-message="Здравствуйте! Хочу уточнить информацию о мебели." aria-label="Написать в WhatsApp" target="_blank" rel="noopener">
+    <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 12a8 8 0 0 1-11.6 7.1L4 20l1-4.2A8 8 0 1 1 20 12Z"/><path d="M9 9.2c.2-.5.4-.5.7-.5h.5c.2 0 .4 0 .6.5l.7 1.6c.1.3.1.4 0 .6l-.3.5c.2.4.5.8.9 1.1.4.3.8.5 1.2.6.3.1.4 0 .6-.2l.5-.6c.2-.2.4-.2.6-.1l1.5.8c.3.2.3.3.3.5 0 .6-.5 1.4-.8 1.7-.3.3-.7.4-1.1.3-1.2-.3-2.5-1-3.5-2-1-1-1.6-2.2-1.8-3.4-.1-.4 0-.8.3-1.1l.3-.4Z"/></svg>
+  </a>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
+
+
+----- styles.css -----
+/* =========================================================
+   Kudiyarov Factory — тёплый деревянный стиль
+   ========================================================= */
+
+:root {
+  --cream: #fbf6ee;
+  --paper: #fffcf6;
+  --ink: #4a382b;
+  --ink-soft: #7a6756;
+  --wood: #8a6a4c;
+  --wood-dark: #4a382b;
+  --wood-light: #c59a6c;
+  --wood-pale: #e6d2b5;
+  --line: rgba(138, 106, 76, 0.18);
+  --shadow: 0 28px 70px rgba(74, 56, 43, 0.14);
+  --shadow-soft: 0 14px 34px rgba(74, 56, 43, 0.1);
+  --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='420' height='420'%3E%3Cfilter id='g'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.012 0.32' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23g)' opacity='0.42'/%3E%3C/svg%3E");
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+  -webkit-text-size-adjust: 100%;
+  text-rendering: optimizeLegibility;
+}
+
+body {
+  margin: 0;
+  color: var(--ink);
+  background: var(--cream);
+  font-family: "Nunito Sans", sans-serif;
+  font-size: 15px;
+  line-height: 1.75;
+  letter-spacing: 0.002em;
+  font-kerning: normal;
+  font-synthesis: none;
+  -webkit-font-smoothing: auto;
+  -moz-osx-font-smoothing: auto;
+  overflow-x: hidden;
+}
+
+::selection {
+  background: rgba(197, 154, 108, 0.28);
+  color: var(--ink);
+}
+
+/* Общая древесная текстура поверх страницы */
+body::before {
+  content: "";
+  position: fixed;
+  inset: 0;
+  z-index: 9998;
+  pointer-events: none;
+  background-image: var(--grain);
+  opacity: 0.035;
+  mix-blend-mode: multiply;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select,
+textarea {
+  font: inherit;
+}
+
+button {
+  cursor: pointer;
+}
+
+h1, h2, h3, h4 {
+  margin: 0;
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 500;
+  line-height: 1.12;
+  letter-spacing: -0.015em;
+}
+
+p {
+  margin: 0;
+}
+
+ul, ol {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.container {
+  width: min(1200px, 100% - 48px);
+  margin-inline: auto;
+}
+
+/* Иконки */
+.topbar__place svg,
+.feature-list__icon svg,
+.contact-card__icon svg,
+.whatsapp-float svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.7;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+}
+
+/* ---------------- Кнопки ---------------- */
+
+.btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  padding: 15px 26px;
+  border: 1px solid transparent;
+  border-radius: 9px;
+  font-size: 12.5px;
+  font-weight: 600;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  line-height: 1;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, background 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+.btn span {
+  font-size: 16px;
+  line-height: 0;
+  transition: transform 0.25s ease;
+}
+
+.btn:hover span {
+  transform: translateX(4px);
+}
+
+.btn--primary {
+  color: #fff8ed;
+  background: linear-gradient(135deg, #9a7757 0%, #4a382b 100%);
+  box-shadow: 0 14px 30px rgba(74, 56, 43, 0.28);
+}
+
+.btn--primary:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 20px 38px rgba(74, 56, 43, 0.34);
+}
+
+.btn--outline {
+  color: var(--ink);
+  border-color: var(--line);
+  background: transparent;
+}
+
+.btn--outline:hover {
+  border-color: var(--wood);
+  background: rgba(138, 106, 76, 0.06);
+}
+
+.btn--ghost {
+  color: var(--ink);
+  border-color: var(--line);
+  background: rgba(255, 250, 242, 0.6);
+}
+
+.btn--ghost:hover {
+  border-color: var(--wood);
+  background: var(--paper);
+}
+
+.btn--light {
+  color: var(--wood-dark);
+  background: #fff8ed;
+  flex: 0 0 auto;
+}
+
+.btn--light:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 14px 30px rgba(0, 0, 0, 0.2);
+}
+
+.btn--small {
+  padding: 11px 18px;
+  font-size: 10px;
+}
+
+.btn--full {
+  width: 100%;
+}
+
+.link-btn {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--wood);
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  transition: color 0.2s ease;
+}
+
+.link-btn:hover {
+  color: var(--wood-dark);
+}
+
+.mini-link {
+  display: inline-block;
+  margin-top: 6px;
+  color: var(--wood);
+  font-size: 12px;
+  font-weight: 700;
+  border-bottom: 1px solid var(--wood-pale);
+  transition: border-color 0.2s ease, color 0.2s ease;
+}
+
+.mini-link:hover {
+  color: var(--wood-dark);
+  border-color: var(--wood-dark);
+}
+
+/* ---------------- Верхняя полоса ---------------- */
+
+.topbar {
+  background: var(--wood-dark);
+  color: #ecddc7;
+  font-size: 11px;
+  letter-spacing: 0.05em;
+}
+
+.topbar__inner {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  height: 34px;
+}
+
+.topbar__place {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+}
+
+.topbar__place svg {
+  width: 13px;
+  height: 13px;
+  color: var(--wood-pale);
+}
+
+.topbar__dot {
+  width: 3px;
+  height: 3px;
+  border-radius: 50%;
+  background: rgba(232, 212, 182, 0.45);
+}
+
+.topbar__phone {
+  margin-left: auto;
+  font-weight: 700;
+  color: #fff4e0;
+}
+
+.topbar__phone:hover {
+  text-decoration: underline;
+}
+
+/* ---------------- Шапка ---------------- */
+
+.header {
+  position: sticky;
+  top: 0;
+  z-index: 50;
+  background: rgba(247, 241, 231, 0.88);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-bottom: 1px solid transparent;
+  transition: box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.header.scrolled {
+  border-bottom-color: var(--line);
+  box-shadow: 0 10px 30px rgba(74, 56, 43, 0.07);
+}
+
+.header__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 28px;
+  height: 84px;
+}
+
+.logo {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  flex: 0 0 auto;
+}
+
+.logo__mark {
+  display: grid;
+  place-items: center;
+  width: 88px;
+  height: 62px;
+  padding: 8px;
+  border-radius: 12px;
+  background: #fff;
+  box-shadow: 0 5px 16px rgba(74, 56, 43, 0.18), inset 0 0 0 1px rgba(138, 106, 76, 0.1);
+}
+
+.logo__mark img {
+  display: block;
+  width: auto;
+  height: auto;
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+}
+
+.logo__text {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.05;
+}
+
+.logo__text strong {
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+
+.logo__text small {
+  margin-top: 0;
+  color: var(--wood);
+  font-family: "DM Serif Display", Georgia, serif;
+  font-size: 12px;
+  font-style: italic;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+  text-transform: none;
+}
+
+.nav {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  margin-left: auto;
+}
+
+.nav a {
+  position: relative;
+  padding: 6px 0;
+  color: var(--ink-soft);
+  font-size: 13px;
+  font-weight: 600;
+  transition: color 0.2s ease;
+}
+
+.nav a::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  right: 100%;
+  bottom: 0;
+  height: 1px;
+  background: var(--wood);
+  transition: right 0.28s ease;
+}
+
+.nav a:hover,
+.nav a.active {
+  color: var(--wood-dark);
+}
+
+.nav a:hover::after,
+.nav a.active::after {
+  right: 0;
+}
+
+.header__actions {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+}
+
+.burger {
+  display: none;
+  width: 42px;
+  height: 42px;
+  padding: 10px;
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  background: transparent;
+}
+
+.burger span {
+  display: block;
+  height: 1.5px;
+  margin: 5px 0;
+  background: var(--ink);
+  transition: transform 0.25s ease, opacity 0.25s ease;
+}
+
+.burger[aria-expanded="true"] span:nth-child(1) {
+  transform: translateY(6.5px) rotate(45deg);
+}
+
+.burger[aria-expanded="true"] span:nth-child(2) {
+  opacity: 0;
+}
+
+.burger[aria-expanded="true"] span:nth-child(3) {
+  transform: translateY(-6.5px) rotate(-45deg);
+}
+
+/* ---------------- Главный экран ---------------- */
+
+.hero {
+  position: relative;
+  overflow: hidden;
+  padding: 70px 0 96px;
+  background:
+    radial-gradient(circle at 12% 8%, rgba(221, 196, 163, 0.38), transparent 42%),
+    radial-gradient(circle at 88% 82%, rgba(197, 154, 108, 0.16), transparent 45%),
+    var(--cream);
+}
+
+.hero__glow {
+  position: absolute;
+  top: -180px;
+  right: -120px;
+  width: 560px;
+  height: 560px;
+  border: 1px solid rgba(138, 106, 76, 0.1);
+  border-radius: 50%;
+  pointer-events: none;
+}
+
+.hero__glow::after {
+  content: "";
+  position: absolute;
+  inset: 60px;
+  border: 1px solid rgba(138, 106, 76, 0.08);
+  border-radius: 50%;
+}
+
+.hero__inner {
+  position: relative;
+  display: grid;
+  grid-template-columns: 1.05fr 0.95fr;
+  gap: 72px;
+  align-items: center;
+  min-height: 610px;
+}
+
+.eyebrow {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--wood);
+  font-size: 11px;
+  font-weight: 600;
+  letter-spacing: 0.14em;
+  text-transform: uppercase;
+}
+
+.eyebrow__line {
+  width: 38px;
+  height: 1px;
+  background: var(--wood-light);
+}
+
+.hero h1 {
+  margin: 22px 0 24px;
+  max-width: 620px;
+  font-size: clamp(52px, 6vw, 86px);
+}
+
+.hero h1 em {
+  display: block;
+  color: var(--wood-light);
+  font-weight: 400;
+  font-style: italic;
+}
+
+.hero__lead {
+  max-width: 500px;
+  color: var(--ink-soft);
+  font-size: 16px;
+  line-height: 1.85;
+}
+
+.hero__buttons {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 14px;
+  margin-top: 34px;
+}
+
+.hero__stats {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 34px;
+  margin-top: 48px;
+  padding-top: 26px;
+  border-top: 1px solid var(--line);
+}
+
+.stat {
+  display: flex;
+  flex-direction: column;
+}
+
+.stat strong {
+  font-family: "Fraunces", serif;
+  font-size: 32px;
+  font-weight: 600;
+  line-height: 1;
+  color: var(--wood-dark);
+}
+
+.stat span {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+.hero__visual {
+  position: relative;
+  padding: 0 24px 24px 0;
+}
+
+.hero__frame {
+  position: relative;
+  padding: 14px;
+  border-radius: 12px;
+  background: linear-gradient(135deg, #8b6038 0%, #4a382b 100%);
+  box-shadow: 0 34px 70px rgba(74, 56, 43, 0.26);
+}
+
+.hero__frame::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  border-radius: 12px;
+  background-image: var(--grain);
+  opacity: 0.22;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.hero__frame img {
+  width: 100%;
+  height: 500px;
+  object-fit: cover;
+  border-radius: 9px;
+  filter: sepia(0.2) saturate(0.92) contrast(0.98) brightness(1.02);
+}
+
+.hero__small {
+  position: absolute;
+  left: -32px;
+  bottom: -30px;
+  width: 210px;
+  padding: 9px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  box-shadow: var(--shadow-soft);
+  transform: rotate(-4deg);
+}
+
+.hero__small img {
+  width: 100%;
+  height: 165px;
+  object-fit: cover;
+  filter: sepia(0.2) saturate(0.92) contrast(0.98) brightness(1.02);
+}
+
+.hero__seal {
+  position: absolute;
+  top: 42px;
+  right: -22px;
+  display: grid;
+  place-content: center;
+  width: 132px;
+  height: 132px;
+  border: 6px solid var(--cream);
+  border-radius: 50%;
+  background: var(--wood-dark);
+  color: #f5e6cf;
+  text-align: center;
+  line-height: 1.35;
+  transform: rotate(9deg);
+  box-shadow: 0 14px 30px rgba(74, 56, 43, 0.24);
+}
+
+.hero__seal span {
+  font-size: 9px;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+  opacity: 0.72;
+}
+
+.hero__seal strong {
+  font-family: "Fraunces", serif;
+  font-size: 22px;
+  font-weight: 600;
+}
+
+.hero__scroll {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  margin-top: 66px;
+  color: rgba(74, 56, 43, 0.45);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.22em;
+  text-transform: uppercase;
+}
+
+.hero__scroll i {
+  position: relative;
+  display: block;
+  width: 54px;
+  height: 1px;
+  background: rgba(138, 106, 76, 0.28);
+  overflow: hidden;
+}
+
+.hero__scroll i::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: var(--wood);
+  animation: scrollLine 2.4s ease-in-out infinite;
+}
+
+@keyframes scrollLine {
+  0% { transform: translateX(-100%); }
+  60%, 100% { transform: translateX(100%); }
+}
+
+/* ---------------- Общие заголовки секций ---------------- */
+
+.section {
+  position: relative;
+  padding: 112px 0;
+}
+
+.section-label {
+  display: inline-flex;
+  align-items: center;
+  gap: 12px;
+  color: var(--wood);
+  font-size: 10.5px;
+  font-weight: 600;
+  letter-spacing: 0.16em;
+  text-transform: uppercase;
+}
+
+.section-label::before {
+  content: "";
+  width: 26px;
+  height: 1px;
+  background: currentColor;
+}
+
+.section-label--light {
+  color: #e6d2b5;
+}
+
+.section h2 {
+  margin-top: 18px;
+  font-size: clamp(38px, 4.2vw, 58px);
+}
+
+.section-lead {
+  margin: 24px 0 18px;
+  color: var(--ink);
+  font-size: 17px;
+  line-height: 1.8;
+}
+
+.section-head {
+  display: flex;
+  align-items: flex-end;
+  justify-content: space-between;
+  gap: 60px;
+  margin-bottom: 48px;
+}
+
+.section-head p {
+  max-width: 390px;
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.section-head--center {
+  flex-direction: column;
+  align-items: center;
+  gap: 18px;
+  text-align: center;
+}
+
+.section-head--center h2 {
+  max-width: 740px;
+}
+
+.section-head--center p {
+  max-width: 560px;
+}
+
+/* ---------------- О фабрике ---------------- */
+
+.about {
+  background: linear-gradient(180deg, #fbf6ee 0%, #fdf8ef 100%);
+}
+
+.about__inner {
+  display: grid;
+  grid-template-columns: 0.95fr 1.05fr;
+  gap: 92px;
+  align-items: center;
+}
+
+.about__photo {
+  position: relative;
+  padding: 15px;
+  background: linear-gradient(135deg, #8b6038, #4a382b);
+  box-shadow: var(--shadow);
+}
+
+.about__photo::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  opacity: 0.2;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.about__photo img {
+  width: 100%;
+  height: 520px;
+  object-fit: cover;
+  filter: sepia(0.2) saturate(0.92) contrast(0.98) brightness(1.02);
+}
+
+.about__text > p:not(.section-lead) {
+  color: var(--ink-soft);
+  font-size: 14px;
+}
+
+.feature-list {
+  display: grid;
+  gap: 20px;
+  margin-top: 36px;
+  padding-top: 30px;
+  border-top: 1px solid var(--line);
+}
+
+.feature-list li {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.feature-list__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border: 1px solid var(--line);
+  border-radius: 50%;
+  color: var(--wood);
+  background: rgba(255, 250, 242, 0.7);
+}
+
+.feature-list__icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.feature-list li span:last-child {
+  display: flex;
+  flex-direction: column;
+  line-height: 1.4;
+}
+
+.feature-list strong {
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.feature-list small {
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+
+/* ---------------- Каталог ---------------- */
+
+.catalog {
+  background: var(--paper);
+}
+
+.products {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 22px;
+}
+
+.product {
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  background: #fffbf4;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: transform 0.35s ease, box-shadow 0.35s ease, border-color 0.35s ease;
+}
+
+.product:hover {
+  transform: translateY(-6px);
+  border-color: rgba(138, 106, 76, 0.34);
+  box-shadow: var(--shadow);
+}
+
+.product__image {
+  position: relative;
+  height: 250px;
+  overflow: hidden;
+  background: #ecddc8;
+}
+
+.product__image img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  filter: sepia(0.2) saturate(0.92) contrast(0.98) brightness(1.02);
+  transition: transform 0.7s ease;
+}
+
+.product:hover .product__image img {
+  transform: scale(1.06);
+}
+
+.product__tag {
+  position: absolute;
+  top: 14px;
+  left: 14px;
+  padding: 6px 10px;
+  border-radius: 6px;
+  background: var(--wood-dark);
+  color: #f6e6ce;
+  font-size: 9px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+}
+
+.product__tag--alt {
+  background: var(--wood-light);
+}
+
+.product__body {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
+  padding: 22px 20px 20px;
+}
+
+.product__row {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 10px;
+}
+
+.product__row h3 {
+  font-size: 24px;
+}
+
+.product__row span {
+  color: var(--wood);
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  white-space: nowrap;
+}
+
+.product__body > p {
+  margin-top: 10px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+.product__foot {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 10px;
+  margin-top: auto;
+  padding-top: 22px;
+}
+
+.product__foot strong {
+  font-family: "Fraunces", serif;
+  font-size: 22px;
+  font-weight: 600;
+  color: var(--wood-dark);
+  white-space: nowrap;
+}
+
+/* ---------------- Материалы ---------------- */
+
+.materials {
+  background:
+    linear-gradient(rgba(250, 244, 234, 0.94), rgba(250, 244, 234, 0.94)),
+    var(--grain);
+}
+
+.swatches {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 20px;
+}
+
+.swatch {
+  padding: 36px 22px 30px;
+  text-align: center;
+  background: rgba(255, 253, 248, 0.72);
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.swatch:hover {
+  transform: translateY(-5px);
+  box-shadow: var(--shadow-soft);
+}
+
+.swatch__photo {
+  position: relative;
+  display: block;
+  width: 112px;
+  height: 112px;
+  margin: 0 auto 24px;
+  padding: 7px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #c59a6c 0%, #6b503d 100%);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 10px 22px rgba(74, 56, 43, 0.18);
+  transition: transform 0.35s ease, box-shadow 0.35s ease;
+}
+
+.swatch:hover .swatch__photo {
+  transform: scale(1.04);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.35), 0 14px 28px rgba(74, 56, 43, 0.26);
+}
+
+.swatch__photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  border-radius: 50%;
+  border: 2px solid #fffcf6;
+  filter: sepia(0.2) saturate(0.92) contrast(0.98) brightness(1.02);
+}
+
+.swatch h3 {
+  font-size: 25px;
+}
+
+.swatch p {
+  margin-top: 10px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.7;
+}
+
+/* ---------------- Процесс ---------------- */
+
+.process {
+  background: var(--paper);
+}
+
+.steps {
+  position: relative;
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 26px;
+  margin-top: 64px;
+}
+
+.steps::before {
+  content: "";
+  position: absolute;
+  top: 31px;
+  left: 4%;
+  right: 4%;
+  height: 1px;
+  background: linear-gradient(90deg, transparent, var(--wood-pale) 12%, var(--wood-pale) 88%, transparent);
+}
+
+.step {
+  position: relative;
+}
+
+.step__num {
+  position: relative;
+  z-index: 1;
+  display: grid;
+  place-items: center;
+  width: 62px;
+  height: 62px;
+  margin-bottom: 26px;
+  border: 1px solid var(--wood-light);
+  border-radius: 50%;
+  background: var(--paper);
+}
+
+.step__num::after {
+  content: "";
+  width: 14px;
+  height: 14px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, var(--wood-light), var(--wood));
+  box-shadow: 0 2px 6px rgba(74, 56, 43, 0.18);
+}
+
+.step h3 {
+  font-size: 24px;
+}
+
+.step p {
+  margin-top: 10px;
+  padding-right: 16px;
+  color: var(--ink-soft);
+  font-size: 12px;
+  line-height: 1.75;
+}
+
+/* ---------------- Рейтинг ---------------- */
+
+.rating {
+  padding: 0 0 112px;
+  background: var(--paper);
+}
+
+.rating__inner {
+  position: relative;
+  display: flex;
+  align-items: center;
+  gap: 50px;
+  overflow: hidden;
+  padding: 48px 60px;
+  border-radius: 14px;
+  background: linear-gradient(120deg, #4a382b 0%, #7a5b45 100%);
+  color: #f8eee0;
+  box-shadow: var(--shadow);
+}
+
+.rating__inner::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: var(--grain);
+  opacity: 0.16;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+
+.rating__score {
+  position: relative;
+  z-index: 1;
+  font-family: "Fraunces", serif;
+  font-size: 116px;
+  font-weight: 600;
+  line-height: 0.9;
+  color: #f0dcc0;
+}
+
+.rating__body {
+  position: relative;
+  z-index: 1;
+  flex: 1;
+}
+
+.rating__body h2 {
+  margin-top: 12px;
+  font-size: clamp(34px, 3.4vw, 48px);
+}
+
+.rating__body p {
+  margin-top: 12px;
+  color: rgba(246, 234, 215, 0.76);
+  font-size: 14px;
+}
+
+.rating__inner .btn {
+  position: relative;
+  z-index: 1;
+}
+
+.reviews-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 26px;
+}
+
+.review {
+  padding: 28px 30px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+.review__stars {
+  color: var(--wood-light);
+  font-size: 15px;
+  letter-spacing: 0.16em;
+  line-height: 1;
+}
+
+.review p {
+  margin-top: 16px;
+  font-family: "Fraunces", Georgia, serif;
+  font-size: 19px;
+  line-height: 1.55;
+  color: var(--ink);
+}
+
+.review__author {
+  display: flex;
+  align-items: baseline;
+  gap: 10px;
+  margin-top: 20px;
+  padding-top: 16px;
+  border-top: 1px solid var(--line);
+}
+
+.review__author strong {
+  font-size: 13px;
+  font-weight: 700;
+}
+
+.review__author span {
+  color: var(--ink-soft);
+  font-size: 11px;
+  letter-spacing: 0.04em;
+}
+
+/* ---------------- Контакты ---------------- */
+
+.contacts {
+  background: var(--cream);
+}
+
+.contacts__grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 70px;
+  align-items: start;
+}
+
+.contact-card {
+  display: flex;
+  gap: 18px;
+  padding: 24px 0;
+  border-bottom: 1px solid var(--line);
+}
+
+.contact-card:first-child {
+  padding-top: 0;
+}
+
+.contact-card__icon {
+  display: grid;
+  place-items: center;
+  flex: 0 0 46px;
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  background: rgba(138, 106, 76, 0.1);
+  color: var(--wood);
+}
+
+.contact-card__icon svg {
+  width: 21px;
+  height: 21px;
+}
+
+.contact-card strong {
+  display: block;
+  font-size: 14px;
+  font-weight: 700;
+}
+
+.contact-card p {
+  margin-top: 6px;
+  color: var(--ink-soft);
+  font-size: 13px;
+  line-height: 1.7;
+}
+
+.contact-card p a:hover {
+  color: var(--wood);
+  text-decoration: underline;
+}
+
+.order-form {
+  padding: 38px;
+  background: var(--paper);
+  border: 1px solid var(--line);
+  border-radius: 14px;
+  box-shadow: var(--shadow-soft);
+}
+
+.order-form__head {
+  margin-bottom: 26px;
+}
+
+.order-form__head h3 {
+  font-size: 30px;
+}
+
+.order-form__head p {
+  margin-top: 8px;
+  color: var(--ink-soft);
+  font-size: 12px;
+}
+
+.field {
+  margin-bottom: 17px;
+}
+
+.field label {
+  display: block;
+  margin-bottom: 7px;
+  color: var(--ink-soft);
+  font-size: 11px;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+}
+
+.field input,
+.field select,
+.field textarea {
+  width: 100%;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 8px;
+  background: #fdf7ee;
+  color: var(--ink);
+  font-size: 14px;
+  outline: none;
+  resize: vertical;
+  transition: border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+}
+
+.field input::placeholder,
+.field textarea::placeholder {
+  color: rgba(90, 67, 49, 0.55);
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--wood-light);
+  background: #fffbf4;
+  box-shadow: 0 0 0 3px rgba(197, 154, 108, 0.14);
+}
+
+.form-note {
+  margin-top: 14px;
+  color: rgba(90, 67, 49, 0.75);
+  font-size: 10px;
+  line-height: 1.6;
+  text-align: center;
+}
+
+/* ---------------- Подвал ---------------- */
+
+.footer {
+  padding: 70px 0 24px;
+  background: var(--wood-dark);
+  color: #ecddc7;
+}
+
+.footer__inner {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr;
+  gap: 50px;
+  padding-bottom: 50px;
+}
+
+.logo--footer .logo__mark {
+  background: #fff;
+  box-shadow: 0 4px 14px rgba(0, 0, 0, 0.22);
+}
+
+.logo--footer .logo__text small {
+  color: var(--wood-pale);
+}
+
+.footer__brand p {
+  margin-top: 20px;
+  color: rgba(232, 212, 182, 0.62);
+  font-size: 12px;
+  line-height: 1.8;
+}
+
+.footer__nav,
+.footer__contact {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 12px;
+  font-size: 12px;
+}
+
+.footer__nav a,
+.footer__contact a {
+  transition: color 0.2s ease;
+}
+
+.footer__nav a:hover,
+.footer__contact a:hover {
+  color: #fff3df;
+}
+
+.footer__bottom {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  padding-top: 22px;
+  border-top: 1px solid rgba(232, 212, 182, 0.14);
+  color: rgba(232, 212, 182, 0.5);
+  font-size: 10px;
+  letter-spacing: 0.04em;
+}
+
+/* ---------------- Плавающая кнопка ---------------- */
+
+.whatsapp-float {
+  position: fixed;
+  right: 22px;
+  bottom: 22px;
+  z-index: 60;
+  display: grid;
+  place-items: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: linear-gradient(145deg, #9a7757, #4a382b);
+  color: #f8ead4;
+  box-shadow: 0 12px 28px rgba(74, 56, 43, 0.32);
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.whatsapp-float:hover {
+  transform: translateY(-3px) scale(1.03);
+  box-shadow: 0 18px 34px rgba(74, 56, 43, 0.4);
+}
+
+.whatsapp-float svg {
+  width: 26px;
+  height: 26px;
+}
+
+/* ---------------- Анимация появления ---------------- */
+
+/* Мягкая кривая для всех переходов — без резкого начала и остановки */
+*,
+*::before,
+*::after {
+  transition-timing-function: cubic-bezier(0.22, 0.61, 0.36, 1) !important;
+}
+
+.js [data-reveal] {
+  opacity: 0;
+  transform: translateY(24px) scale(0.985);
+  filter: blur(4px);
+  transition: opacity 1.05s, transform 1.05s, filter 1.05s;
+}
+
+.js [data-reveal].is-visible {
+  opacity: 1;
+  transform: none;
+  filter: blur(0);
+}
+
+/* ---------------- Адаптив ---------------- */
+
+@media (max-width: 1100px) {
+  .hero__inner {
+    gap: 46px;
+  }
+
+  .hero__frame img {
+    height: 440px;
+  }
+
+  .products,
+  .swatches {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .steps {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    row-gap: 40px;
+  }
+
+  .steps::before {
+    display: none;
+  }
+
+  .about__inner {
+    gap: 56px;
+  }
+
+  .rating__inner {
+    gap: 34px;
+    padding: 40px 44px;
+  }
+
+  .rating__score {
+    font-size: 96px;
+  }
+
+  .contacts__grid {
+    gap: 44px;
+  }
+}
+
+@media (max-width: 860px) {
+  .header__inner {
+    height: 72px;
+  }
+
+  .nav {
+    position: absolute;
+    top: 100%;
+    left: 0;
+    right: 0;
+    z-index: 5;
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 0;
+    margin: 0;
+    padding: 10px 24px 20px;
+    background: var(--paper);
+    border-bottom: 1px solid var(--line);
+    box-shadow: 0 18px 30px rgba(74, 56, 43, 0.1);
+    opacity: 0;
+    transform: translateY(-8px);
+    pointer-events: none;
+    transition: opacity 0.25s ease, transform 0.25s ease;
+  }
+
+  .nav.is-open {
+    opacity: 1;
+    transform: none;
+    pointer-events: auto;
+  }
+
+  .nav a {
+    padding: 13px 0;
+    border-bottom: 1px solid var(--line);
+    font-size: 14px;
+  }
+
+  .nav a:last-child {
+    border-bottom: 0;
+  }
+
+  .nav a::after {
+    display: none;
+  }
+
+  .burger {
+    display: block;
+  }
+
+  .header__calc {
+    display: none;
+  }
+
+  .hero {
+    padding: 56px 0 80px;
+  }
+
+  .hero__inner {
+    grid-template-columns: 1fr;
+    gap: 60px;
+    min-height: 0;
+  }
+
+  .hero__content {
+    max-width: 640px;
+  }
+
+  .hero__visual {
+    width: min(560px, 100%);
+    margin-inline: auto;
+    padding-right: 0;
+  }
+
+  .hero__frame img {
+    height: 420px;
+  }
+
+  .hero__seal {
+    right: 8px;
+  }
+
+  .hero__scroll {
+    margin-top: 48px;
+  }
+
+  .section {
+    padding: 84px 0;
+  }
+
+  .about__inner {
+    grid-template-columns: 1fr;
+    gap: 64px;
+  }
+
+  .about__media {
+    width: min(560px, 100%);
+    margin-inline: auto;
+  }
+
+  .about__photo img {
+    height: 420px;
+  }
+
+  .section-head {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 18px;
+  }
+
+  .contacts__grid {
+    grid-template-columns: 1fr;
+  }
+
+  .rating {
+    padding-bottom: 84px;
+  }
+
+  .rating__inner {
+    flex-wrap: wrap;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+@media (max-width: 600px) {
+  .container {
+    width: min(1200px, 100% - 36px);
+  }
+
+  .topbar__inner {
+    gap: 10px;
+    font-size: 10px;
+  }
+
+  .topbar__place,
+  .topbar__dot {
+    display: none;
+  }
+
+  .hero h1 {
+    font-size: clamp(44px, 12vw, 62px);
+  }
+
+  .hero__buttons {
+    flex-direction: column;
+    align-items: stretch;
+  }
+
+  .hero__buttons .btn {
+    width: 100%;
+  }
+
+  .hero__stats {
+    gap: 24px;
+  }
+
+  .stat strong {
+    font-size: 26px;
+  }
+
+  .hero__frame {
+    padding: 10px;
+  }
+
+  .hero__frame img {
+    height: 340px;
+  }
+
+  .hero__small {
+    left: -6px;
+    bottom: -22px;
+    width: 152px;
+  }
+
+  .hero__small img {
+    height: 120px;
+  }
+
+  .hero__seal {
+    top: 24px;
+    right: -6px;
+    width: 104px;
+    height: 104px;
+    border-width: 4px;
+  }
+
+  .hero__seal strong {
+    font-size: 18px;
+  }
+
+  .hero__seal span {
+    font-size: 7px;
+  }
+
+  .section {
+    padding: 70px 0;
+  }
+
+  .section h2 {
+    font-size: 38px;
+  }
+
+  .about__photo img {
+    height: 340px;
+  }
+
+  .products,
+  .swatches,
+  .steps {
+    grid-template-columns: 1fr;
+  }
+
+  .product__image {
+    height: 280px;
+  }
+
+  .steps {
+    margin-top: 46px;
+  }
+
+  .rating {
+    padding-bottom: 70px;
+  }
+
+  .rating__inner {
+    gap: 18px;
+    padding: 30px 26px;
+  }
+
+  .rating__score {
+    font-size: 76px;
+  }
+
+  .rating__inner .btn {
+    width: 100%;
+  }
+
+  .order-form {
+    padding: 26px 22px;
+  }
+
+  .footer {
+    padding-top: 54px;
+  }
+
+  .footer__inner {
+    grid-template-columns: 1fr;
+    gap: 34px;
+  }
+
+  .footer__bottom {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .whatsapp-float {
+    right: 14px;
+    bottom: 14px;
+    width: 48px;
+    height: 48px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  .js [data-reveal] {
+    opacity: 1;
+    transform: none;
+    filter: none;
+  }
+}
+
+
+
+----- script.js -----
+(function () {
+  "use strict";
+
+  const WA_NUMBER = "77470939235";
+
+  function waUrl(message) {
+    return "https://wa.me/" + WA_NUMBER + "?text=" + encodeURIComponent(message);
+  }
+
+  /* Тень шапки при прокрутке */
+  const header = document.getElementById("header");
+  if (header) {
+    const updateHeader = () => header.classList.toggle("scrolled", window.scrollY > 12);
+    updateHeader();
+    window.addEventListener("scroll", updateHeader, { passive: true });
+  }
+
+  /* Мобильное меню */
+  const burger = document.getElementById("burger");
+  const nav = document.getElementById("nav");
+
+  function closeMenu() {
+    if (!nav || !burger) return;
+    nav.classList.remove("is-open");
+    burger.setAttribute("aria-expanded", "false");
+    burger.setAttribute("aria-label", "Открыть меню");
+  }
+
+  if (burger && nav) {
+    burger.addEventListener("click", () => {
+      const isOpen = nav.classList.toggle("is-open");
+      burger.setAttribute("aria-expanded", String(isOpen));
+      burger.setAttribute("aria-label", isOpen ? "Закрыть меню" : "Открыть меню");
+    });
+
+    nav.querySelectorAll("a").forEach((link) => link.addEventListener("click", closeMenu));
+    document.addEventListener("keydown", (event) => {
+      if (event.key === "Escape") closeMenu();
+    });
+  }
+
+  /* Появление блоков при прокрутке */
+  const revealItems = document.querySelectorAll("[data-reveal]");
+  if ("IntersectionObserver" in window) {
+    const revealObserver = new IntersectionObserver(
+      (entries, observer) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("is-visible");
+            observer.unobserve(entry.target);
+          }
+        });
+      },
+      { threshold: 0.1, rootMargin: "0px 0px -40px 0px" }
+    );
+    revealItems.forEach((item) => revealObserver.observe(item));
+  } else {
+    revealItems.forEach((item) => item.classList.add("is-visible"));
+  }
+
+  /* Подсветка текущего раздела в меню */
+  const navLinks = Array.from(document.querySelectorAll(".nav a"));
+  const sections = document.querySelectorAll("main section[id]");
+  if ("IntersectionObserver" in window && navLinks.length) {
+    const sectionObserver = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (!entry.isIntersecting) return;
+          navLinks.forEach((link) => {
+            const active = link.getAttribute("href") === "#" + entry.target.id;
+            link.classList.toggle("active", active);
+            if (active) {
+              link.setAttribute("aria-current", "true");
+            } else {
+              link.removeAttribute("aria-current");
+            }
+          });
+        });
+      },
+      { rootMargin: "-45% 0px -50% 0px" }
+    );
+    sections.forEach((section) => sectionObserver.observe(section));
+  }
+
+  /* Кнопки WhatsApp с готовым сообщением */
+  document.querySelectorAll(".js-wa").forEach((element) => {
+    const url = waUrl(element.dataset.message || "Здравствуйте! Хочу уточнить информацию о мебели.");
+    if (element.tagName === "A") {
+      element.setAttribute("href", url);
+    } else {
+      element.addEventListener("click", () => window.open(url, "_blank", "noopener"));
+    }
+  });
+
+  /* Форма заявки: собираем сообщение и открываем WhatsApp */
+  const form = document.getElementById("orderForm");
+  if (form) {
+    form.addEventListener("submit", (event) => {
+      event.preventDefault();
+
+      const data = new FormData(form);
+      const name = String(data.get("name") || "").trim();
+      const phone = String(data.get("phone") || "").trim();
+      const interest = String(data.get("interest") || "").trim();
+      const message = String(data.get("message") || "").trim();
+
+      const text = [
+        "Здравствуйте! Хочу заказать консультацию.",
+        "Имя: " + name,
+        "Телефон: " + phone,
+        "Интересует: " + interest,
+        message ? "Сообщение: " + message : ""
+      ]
+        .filter(Boolean)
+        .join("\n");
+
+      window.open(waUrl(text), "_blank", "noopener");
+    });
+  }
+})();
+
+
+
+----- build.ps1 -----
+# Builds a self-contained index.html from the source files.
+# Every image is embedded as base64 so the page works offline and on a phone.
+
+$ErrorActionPreference = 'Stop'
+
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+$source = Join-Path $root 'index.source.html'
+$cssPath = Join-Path $root 'styles.css'
+$jsPath = Join-Path $root 'script.js'
+$output = Join-Path $root 'index.html'
+
+$html = [IO.File]::ReadAllText($source, [Text.Encoding]::UTF8)
+$css = [IO.File]::ReadAllText($cssPath, [Text.Encoding]::UTF8)
+$js = [IO.File]::ReadAllText($jsPath, [Text.Encoding]::UTF8)
+
+# Fallback background if an image somehow fails to load
+$css += "`n`n.img-fallback { background: linear-gradient(135deg, #e6d2b5, #9a7757); }`n"
+
+$html = $html.Replace('<link rel="stylesheet" href="styles.css" />', "<style>`n$css`n</style>")
+$html = $html.Replace('<script src="script.js"></script>', "<script>`n$js`n</script>")
+
+# Data URIs for local images
+$data = @{}
+foreach ($rel in @(
+  'assets/logo-tree.png',
+  'assets/materials/rogozhka.png',
+  'assets/materials/bukle.png',
+  'assets/materials/velur.png',
+  'assets/materials/eco-kozha.png'
+)) {
+  $path = Join-Path $root ($rel -replace '/', '\')
+  $bytes = [IO.File]::ReadAllBytes($path)
+  $data[$rel] = 'data:image/png;base64,' + [Convert]::ToBase64String($bytes)
+}
+
+# Optimized local copies of the stock photos (no network needed)
+$photoMap = @{
+  'https://images.unsplash.com/photo-1555041469-a586c61ea9bc?auto=format&amp;fit=crop&amp;w=1200&amp;q=85' = 'hero-main.jpg'
+  'https://images.unsplash.com/photo-1538688525198-9b88f6f53126?auto=format&amp;fit=crop&amp;w=700&amp;q=85' = 'hero-small.jpg'
+  'https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&amp;fit=crop&amp;w=1100&amp;q=85' = 'about.jpg'
+  'https://images.unsplash.com/photo-1493663284031-b7e3aefcae8e?auto=format&amp;fit=crop&amp;w=900&amp;q=85' = 'product-1.jpg'
+  'https://images.unsplash.com/photo-1567016432779-094069958ea5?auto=format&amp;fit=crop&amp;w=900&amp;q=85' = 'product-2.jpg'
+  'https://images.unsplash.com/photo-1540574163026-643ea20ade25?auto=format&amp;fit=crop&amp;w=900&amp;q=85' = 'product-3.jpg'
+  'https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?auto=format&amp;fit=crop&amp;w=900&amp;q=85' = 'product-4.jpg'
+}
+foreach ($url in $photoMap.Keys) {
+  $path = Join-Path $root ('assets\photos\' + $photoMap[$url])
+  $bytes = [IO.File]::ReadAllBytes($path)
+  $data[$url] = 'data:image/jpeg;base64,' + [Convert]::ToBase64String($bytes)
+}
+
+$replaced = 0
+$html = [regex]::Replace($html, 'src="([^"]+)"', {
+  param($match)
+  $key = $match.Groups[1].Value
+  if ($data.ContainsKey($key)) {
+    $script:replaced++
+    return 'src="' + $data[$key] + '"'
+  }
+  return $match.Value
+})
+
+# Embedded images must not be lazy: Chrome does not load lazy data: URLs
+$html = $html.Replace(' loading="lazy"', '')
+
+# Hide a broken image instead of showing the question-mark placeholder
+$fallback = "`n<script>`ndocument.querySelectorAll('img').forEach(function(img){`n  img.addEventListener('error', function(){`n    var p = img.parentElement;`n    img.style.visibility = 'hidden';`n    if (p) p.classList.add('img-fallback');`n  });`n});</script>`n"
+$html = $html.Replace('</body>', $fallback + '</body>')
+
+[IO.File]::WriteAllText($output, $html, (New-Object Text.UTF8Encoding($false)))
+
+Write-Output ("OK: " + $output)
+Write-Output ("Embedded images: " + $replaced)
+Write-Output ("Size: " + (Get-Item $output).Length)
+
+
+
+----- check-secrets.ps1 -----
+# Проверка: нет ли в файлах сайта API-ключей и токенов.
+# Запуск: powershell -ExecutionPolicy Bypass -File check-secrets.ps1
+# Сканируются только файлы, которые попадают в браузер. .env и README пропускаются,
+# потому что там ключи могут быть просто заготовками в комментариях.
+
+$ErrorActionPreference = 'Stop'
+$root = Split-Path -Parent $MyInvocation.MyCommand.Path
+
+$names = @('index.html', 'index.source.html', 'styles.css', 'script.js', 'build.ps1')
+$patterns = @(
+  'api[_-]?key',
+  'apikey',
+  'access[_-]?key',
+  'secret',
+  'token',
+  'bearer',
+  'client[_-]?secret',
+  'authorization',
+  'password|passwd',
+  'sk-[A-Za-z0-9]{16,}',
+  'AIza[0-9A-Za-z_-]{30,}',
+  'xox[baprs]-[A-Za-z0-9-]{10,}',
+  'gh[pousr]_[A-Za-z0-9]{20,}',
+  'AKIA[0-9A-Z]{16}',
+  '-----BEGIN .*PRIVATE KEY-----'
+)
+
+$hits = 0
+foreach ($name in $names) {
+  $path = Join-Path $root $name
+  if (-not (Test-Path $path)) { continue }
+
+  $text = [IO.File]::ReadAllText($path, [Text.Encoding]::UTF8)
+  # Встроенные картинки — это base64, а не ключи. Убираем их из проверки.
+  $text = [regex]::Replace($text, 'data:(?:image|font|application)/[^"\s]{100,}', '<EMBEDDED_DATA>')
+  $lines = $text -split "`r?`n"
+
+  for ($i = 0; $i -lt $lines.Count; $i++) {
+    $line = $lines[$i]
+    foreach ($pattern in $patterns) {
+      if ([regex]::IsMatch($line, $pattern, 'IgnoreCase')) {
+        $show = $line.Trim()
+        if ($show.Length -gt 160) { $show = $show.Substring(0, 160) + '...' }
+        Write-Output ("HIT " + $name + ":" + ($i + 1) + " [" + $pattern + "] " + $show)
+        $hits++
+        break
+      }
+    }
+  }
+}
+
+Write-Output ("TOTAL SUSPICIOUS MATCHES: " + $hits)
+if ($hits -eq 0) { Write-Output "OK: no API keys or tokens found in site files." }
+
+
+
+----- .env.example -----
+# Шаблон переменных окружения. Без секретов — можно коммитить и отправлять.
+# Скопируйте в .env и заполните значения на своём компьютере.
+
+WA_PHONE=
+CONTACT_EMAIL=
+
+# TELEGRAM_BOT_TOKEN=
+# 2GIS_API_KEY=
+# GOOGLE_MAPS_API_KEY=
+# SMTP_HOST=
+# SMTP_PASSWORD=
+
+
+
+----- .gitignore -----
+# Секреты и локальные настройки
+.env
+.env.*
+!.env.example
+secrets/
+*.pem
+*.key
+
+# Логи
+*.log
+npm-debug.log*
+
+# Зависимости и кэш
+node_modules/
+.cache/
+
+# Временные файлы ОС и редакторов
+.DS_Store
+Thumbs.db
+*.tmp
+~$*
+
+
+
